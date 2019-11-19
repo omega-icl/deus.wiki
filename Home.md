@@ -1,1 +1,1 @@
-Welcome to the deus wiki!
+Welcome to the DEUS wiki!
